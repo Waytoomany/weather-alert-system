@@ -1,0 +1,129 @@
+.CurrentWeatherCard {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    background-color:  var(--card-bg);
+    transition: all 0.5s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    padding: 20px;
+    box-sizing: border-box;
+
+}
+
+.therm-img {
+    font-size: 1.3rem;
+    margin-right: 10px;
+    color: var(--font-color);
+    transition: all 0.5s;
+}
+
+.CurrentWeatherCard > header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+
+.CurrentWeatherCard > header > h1 {
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.currentTemperature {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 25px;
+    padding: 12px 25px;
+    height: 25vh;
+    border-radius: 16px;
+}
+
+.currentTemperature.normal {
+    border: 2px solid #2e7d32;
+    background-color: rgba(46, 125, 50, 0.15);
+}
+
+.currentTemperature.warm {
+    border: 2px solid #b38f00;
+    background-color: rgba(179, 143, 0, 0.15);
+}
+
+.currentTemperature.hot {
+    border: 2px solid #cc7a00;
+    background-color: rgba(204, 122, 0, 0.15);
+}
+
+.currentTemperature.critical {
+    border: 2px solid #cc0000;
+    background-color: rgba(204, 0, 0, 0.15);
+}
+
+.currentTemperature > h3 {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.currentTemperature > .temperature {
+    font-size: 40px;
+    margin: 0;
+}
+
+.currentTemperature.normal > .temperature { color: #2e7d32; }
+.currentTemperature.warm > .temperature { color: #b38f00; }
+.currentTemperature.hot > .temperature { color: #cc7a00; }
+.currentTemperature.critical > .temperature { color: #cc0000; }
+
+.currentTemperature > p.heat-advisory {
+    border-bottom-style: dashed;
+    border-bottom-width: .5px;
+    font-size: 16px;
+    padding-bottom: 5px;
+    margin-bottom: 16px;
+}
+
+.currentTemperature.normal > p.heat-advisory { border-color: #2e7d32; color: #2e7d32; }
+.currentTemperature.warm > p.heat-advisory { border-color: #b38f00; color: #b38f00; }
+.currentTemperature.hot > p.heat-advisory { border-color: #cc7a00; color: #cc7a00; }
+.currentTemperature.critical > p.heat-advisory { border-color: #cc0000; color: #cc0000; }
+
+.currentTemperature > p{
+    margin: 0;
+    font-size: 12px;
+}
+
+.currentWeather {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 15px;
+    padding: 0 25px;
+    height: 17vh;
+
+    border: 2px solid #1976d2;
+    border-radius: 16px;
+    background-color: rgba(25, 118, 210, 0.15);
+}
+
+.currentWeather > header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.currentWeather > header > h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.currentWeather > p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+

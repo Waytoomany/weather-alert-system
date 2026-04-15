@@ -1,0 +1,54 @@
+.actions-card {
+    margin-top: 20px;
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--card-bg);
+    transition: all 0.5s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    padding: 0 20px 20px 20px;
+    box-sizing: border-box;
+}
+
+.actions-card .actions-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.actions-card .quick-action-icon {
+    font-size: 1.3rem;
+    margin-right: 10px;
+    color: var(--font-color);
+    transition: all 0.5s;
+}
+
+.actions-card .actions-card-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 8px;
+
+}
+
+.actions-card .actions-card-body > button {
+    transition: all 0.5s;
+    text-align: left;
+    border-radius: 8px;
+    border: 1px solid var(--font-color);
+    padding: 10px 15px;
+    background-color: var(--card-bg);
+    color: var(--font-color);
+    font-weight: 500;
+    cursor: pointer;
+    width: 100%;
+}
+.actions-card .actions-card-body > button:hover {
+    transition: all 0.2s;
+    background-color: var(--hover-bg);
+}
+
+.actions-card .actions-card-body > button:focus-visible {
+    outline: 2px solid #1976d2;
+    outline-offset: 2px;
+}

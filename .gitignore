@@ -1,0 +1,28 @@
+# Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Java build
+out/
+target/
+
+# OS
+.DS_Store.DS_Store
+.DS_Store
+
+# Database info
+backend-spring/**/application-local.properties
+# Run CMD
+/run-dev.cmd
+#Run SH
+/start.sh
+/dev-kill.sh
+/dev-start-mobile.sh
+#Moblie
+.expo/
+/dev-run-core.sh

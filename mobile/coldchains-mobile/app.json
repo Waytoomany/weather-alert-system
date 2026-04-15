@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "ColdChains Driver",
+    "slug": "coldchains-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "extra": {
+      "apiBaseUrl": "https://cold-chains.onrender.com"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "ColdChains needs your location to provide real-time weather alerts along your route.",
+          "locationWhenInUsePermission": "ColdChains needs your location to provide real-time weather alerts along your route.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isIosBackgroundLocationEnabled": true
+        }
+      ],
+      "expo-notifications",
+      "expo-secure-store"
+    ],
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.coldchains.driver",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ColdChains needs your location to provide real-time weather alerts along your route.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "ColdChains needs your location to provide real-time weather alerts along your route.",
+        "UIBackgroundModes": ["location"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.coldchains.driver",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "FOREGROUND_SERVICE",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+.critical-alert-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #cc0000;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.alert-main-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.alert-danger-icon {
+    font-size: 24px;
+}
+
+.alert-text-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.alert-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.alert-subtitle {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.alert-action {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.acknowledge-button {
+    background-color: white;
+    color: #cc0000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.acknowledge-button:hover {
+    background-color: #fff1f0;
+}
+
+.check-circle-icon {
+    font-weight: 900;
+}

@@ -1,0 +1,396 @@
+/* Dark Mode Toggle */
+.driver-page.dark {
+    background-color: var(--page-bg);
+    color: #f5f5f5;
+    --card-bg: black;
+    --font-color: white;
+    --hover-bg: gray;
+    --page-bg: #252323;
+
+    transition: all 0.5s;
+   /* --page-bg: #252323; */
+
+    /* Alert Colors */
+    --normal-bg: rgba(46, 125, 50, 0.07);
+}
+
+.driver-page {
+    background-color: var(--page-bg);
+    color: black;
+    --card-bg: white;
+    --hover-bg: gray;
+    --font-color: black;
+    --page-bg: aliceblue;
+
+    transition: all 0.5s;
+
+    /* Alert Colors */
+    --normal-bg: rgba(46, 125, 50, 0.07);
+}
+
+/* Dark Mode Toggle END */
+
+.dashboard-grid {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr; /* Narrower map for square look */
+    gap: 20px;
+    padding: 20px 80px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Route Change Quick Buttons */
+.driver-page .route-change-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background-color: rgba(0, 0, 0, 0.8);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.driver-page .route-change-body {
+    background-color: var(--card-bg);
+    border-radius: 20px;
+    border: 1px solid var(--font-color);
+    height: 25%;
+    width: 75%;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Just the Close Button */
+.driver-page .route-change-body > button {
+    width: 25%;
+    font-size: 1rem;
+    background-color: var(--card-bg);
+    color: var(--font-color);
+
+    border-radius: 10px;
+    border: 1px solid var(--font-color);
+}
+
+.driver-page .route-change-body > button:hover {
+    background-color: var(--hover-bg);
+}
+/*                         */
+
+.driver-page .route-change-buttons {
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+.driver-page .btn-icon {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.driver-page .route-change-buttons > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--card-bg);
+    color: var(--font-color);
+
+    width: 22%;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 1px solid var(--font-color);
+}
+
+.driver-page .route-change-buttons > button:hover {
+    background-color: var(--hover-bg);
+}
+
+.driver-page .route-change-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.driver-page .route-change-header > h3,
+.driver-page .route-change-header-icon {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* Route Change Quick Buttons END */
+
+/* Account Pop-up CSS */
+
+.driver-page .account-popup {
+
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    border: 1px solid black;
+    height: 90%;
+    width: 45%;
+    padding: 12px 0 30px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+}
+
+.driver-page .account-popup-form {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 12px;
+
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    border: 2px solid black;
+    padding: 15px 60px 5px 60px;
+    width: 50%;
+    height: 80%;
+
+}
+
+.driver-page .account-popup-form > input,
+.driver-page .account-popup-form > select,
+.driver-page .account-popup-form > button {
+    border-radius: 10px;
+    border: none;
+    padding: 8px 10px;
+    background-color: #e5e2e2;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.driver-page .account-popup-form .account-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 1em;
+}
+
+.driver-page .account-popup-form > input {
+    margin-bottom: 10px;
+    width: 92%;
+}
+
+.driver-page .account-popup-form > label,
+.driver-page .account-popup-form > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+}
+
+.driver-page .account-popup-header {
+    margin-top: 0;
+}
+
+.driver-page .close-button, .save-info-button {
+    width: 100%;
+    background-color: var(--card-bg);
+    color: black;
+    border-radius: 10px;
+    border: 1px solid var(--font-color);
+
+}
+
+.driver-page .close-button:hover {
+    background-color: var(--hover-bg);
+}
+
+.driver-page .save-info-button:hover {
+    background-color: var(--hover-bg);
+}
+
+/* Account Pop-up END */
+
+
+
+.full-width-column {
+    grid-column: 1 / -1;
+}
+
+.left-column,
+.right-column {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Assigned Routes Card CSS */
+.assigned-routes-card {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    border-color: var(--font-color);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    box-sizing: border-box;
+    width: 100%;
+
+    transition: all 0.5s;
+}
+
+.assigned-routes-header h3 {
+    margin: 0;
+    margin-bottom: 16px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.assigned-routes-body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.route-item-button {
+    text-align: left;
+    padding: 14px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    background: var(--card-bg);
+    cursor: pointer;
+    transition: all 0.5s;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.route-item-button:hover {
+    border-color: var(--font-color);
+    background-color: lightgray;
+
+    transition: all 0.2s;
+}
+
+.route-item-button.selected {
+    border: 2px solid var(--font-color);
+
+    transition: all 0.5s;
+}
+
+.route-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.route-id {
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: var(--font-color);
+
+    transition: all 0.5s;
+}
+
+.route-status-badge {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    background: #f1f3f4;
+    color: #5f6368;
+    text-transform: capitalize;
+}
+
+.route-status-badge.active {
+    background: #e6f4ea;
+    color: #1e8e3e;
+}
+
+.route-item-details p {
+    margin: 4px 0;
+    font-size: 13px;
+    color: #555;
+}
+
+.assigned-routes-tip {
+    margin-top: 14px;
+    font-size: 11px;
+    color: #888;
+    font-style: italic;
+}
+
+/* Assigned Routes Card END */
+
+.dashboard-loading-msg {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+/* Mobile layout Overrides */
+@media (max-width: 768px) {
+     .dashboard-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 90%;
+        padding: 16px;
+        gap: 10px;
+
+    }
+
+    /* Route Quick Change Buttons */
+    .driver-page .route-change-body {
+        width: 80%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .driver-page .route-change-body > button {
+        width: 35%;
+    }
+
+    .driver-page .route-change-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .driver-page .route-change-buttons > button {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .driver-page .route-change-header > h3,
+    .driver-page .route-change-header-icon {
+        font-size: 1.3rem;
+    }
+    /* Route Quick Change Buttons END*/
+
+    /* Account Popup */
+    .driver-page .account-popup {
+        width: 85%;
+        height: 90%;
+        overflow-y: auto;
+    }
+    .driver-page .account-popup-form {
+        width: 80%;
+        padding: 15px 20px;
+    }
+
+    .driver-page .account-popup-header {
+        font-size: .8rem;
+    }
+
+    .driver-page .account-popup-form > button {
+        color: black;
+    }
+    /* Account Popup END*/
+}

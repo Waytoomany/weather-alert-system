@@ -1,0 +1,163 @@
+.route-container {
+    margin-top: 20px;
+    margin-left: 0;
+    padding: 20px;
+    max-height: 70vh;
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--card-bg);
+    transition: all 0.5s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.route-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.route-header > h3 {
+    margin: 0;
+}
+
+.ping-img {
+    font-size: 1.3rem;
+    margin-right: 10px;
+    color: var(--font-color);
+    transition: all 0.5s;
+}
+
+.route-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 1.5rem;
+    flex-grow: 1;
+    overflow: hidden;
+    min-height: 0;
+}
+
+.route-details > h4 {
+    opacity: 0.5;
+    margin: 0 0 0.5rem 0;
+}
+
+.route-details > p {
+    margin-top: 0;
+}
+
+.delivery-stop {
+    background-color: #f0f2f5;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border-left: 4px solid #1976d2;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.delivery-stop.completed {
+    border-left-color: #2e7d32;
+    background-color: #f1f8f1;
+}
+
+.delivery-stop.pending {
+    border-left-color: #1976d2;
+}
+
+.stop-name {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.stop-num {
+    margin: 0;
+    margin-top: 2px;
+    font-weight: 500;
+    color: #555;
+    font-size: 0.85rem;
+}
+
+.stop-condition {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #555;
+    font-style: italic;
+}
+
+.stop-temp {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.stop-temp.normal {
+    color: #2e7d32;
+}
+
+.stop-temp.warm {
+    color: #b38f00;
+}
+
+.stop-temp.hot {
+    color: #cc7a00;
+}
+
+.stop-temp.critical {
+    color: #cc0000;
+}
+
+.stop-status {
+    margin: 0;
+    border-radius: 4px;
+    background-color: white;
+    padding: 2px 6px;
+    font-size: 0.7rem;
+    text-transform: capitalize;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.delivery-stop.completed .stop-status {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.delivery-stop.pending .stop-status {
+    color: #1976d2;
+}
+
+.delivery-left {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.delivery-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.stop-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 10px;
+    flex-grow: 1;
+    overflow-y: auto;
+    min-height: 0;
+}

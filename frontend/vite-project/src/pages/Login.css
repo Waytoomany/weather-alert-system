@@ -1,0 +1,146 @@
+body {
+    font-family: 'Avenir', Helvetica, Arial, sans-serif;
+    background-color: aliceblue;
+    margin: 0;
+}
+
+.login-page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.login-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+.login-header > h1 {
+    font-size: 2rem;
+}
+
+.login-header > p {
+    opacity: 50%;
+}
+
+.truck-logo {
+    height: 100px;
+    padding: 50px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px;
+
+}
+
+.login-form > input {
+    border-radius: 10px;
+    border-style: none;
+    height: 30px;
+    background-color: lightgray;
+    text-indent: 12px;
+}
+
+.login-form > label {
+    font-weight: bold;
+    font-size: small;
+}
+
+.submit-button {
+    border-radius: 20px;
+    border-style: none;
+    height: 35px;
+    background-color: #070725;
+    cursor: pointer;
+    color: white;
+
+}
+
+.submit-button:hover {
+    background-color: #0f0f4d;
+}
+
+.forgot-password-button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin-top: 1rem;
+
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+
+    align-self: center;
+}
+
+.forgot-password-button:hover {
+   color: #0101c0;
+}
+
+.login-card {
+    border-style: solid;
+    border-radius: 15px;
+    border-color: lightslategray;
+    border-width: thin;
+
+    width: min(85%, 500px);
+    padding: 30px;
+
+    background-color: white;
+    user-select: none;
+
+}
+
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.popup {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px;
+
+    display: grid;
+    flex-direction: column;
+}
+
+.popup > h2 {
+   text-align: center;
+}
+
+.popup > button {
+    background: none;
+    border: none;
+    padding: 0;
+
+    color: black;
+    cursor: pointer;
+
+    align-self: center;
+}
+
+.popup > button:hover {
+    color: #949494;
+}
+
+.login-card main {
+    outline: none;
+}
